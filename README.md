@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/codemaster-cmd/DSA-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/codemaster-cmd/DSA-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3833-count-dominant-indices](https://github.com/codemaster-cmd/DSA-practice/tree/master/3833-count-dominant-indices) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/codemaster-cmd/DSA-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/codemaster-cmd/DSA-practice/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/codemaster-cmd/DSA-practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/codemaster-cmd/DSA-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3833-count-dominant-indices](https://github.com/codemaster-cmd/DSA-practice/tree/master/3833-count-dominant-indices) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/codemaster-cmd/DSA-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Linked List
 |  |
 | ------- |
