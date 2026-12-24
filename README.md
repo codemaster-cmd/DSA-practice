@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/codemaster-cmd/DSA-practice/tree/master/0012-integer-to-roman) |
 | [0202-happy-number](https://github.com/codemaster-cmd/DSA-practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/codemaster-cmd/DSA-practice/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/codemaster-cmd/DSA-practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/codemaster-cmd/DSA-practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/codemaster-cmd/DSA-practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/codemaster-cmd/DSA-practice/tree/master/0509-fibonacci-number) |
@@ -432,4 +433,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/codemaster-cmd/DSA-practice/tree/master/1992-find-all-groups-of-farmland) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/codemaster-cmd/DSA-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
