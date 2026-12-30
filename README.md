@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/codemaster-cmd/DSA-practice/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/codemaster-cmd/DSA-practice/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/codemaster-cmd/DSA-practice/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/codemaster-cmd/DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/codemaster-cmd/DSA-practice/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/codemaster-cmd/DSA-practice/tree/master/0012-integer-to-roman) |
 | [0141-linked-list-cycle](https://github.com/codemaster-cmd/DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/codemaster-cmd/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
